@@ -1,6 +1,4 @@
-#summary Details of the official Selenium documentation
-
-The official documentation for Selenium can be found at http://seleniumhq.org/docs/
+The official documentation for Selenium can be found at http://www.seleniumhq.org/
 
 # Getting Involved
 
