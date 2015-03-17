@@ -18,51 +18,8 @@ We use reStructured Text for structuring and shaping the documentation, therefor
  * http://docutils.sourceforge.net/docs/ref/rst/restructuredtext.html (longer, more advanced)
 
 ## Local machine parsing using Sphinx
+
 The RST files written by the team are parsed using Sphinx, a python documentation tool that takes care of the styling and superficial stuff. To do this manually, you must first install Sphinx (which also needs python)
-
-### Install Python
-Already installed on most `*`NIX, and on Mac OS X. Grab the installer from http://python.org/download/ if you use Windows.
-
-  Notice: the version of python recommended to install is 2.5.x (latest setuptools windows installer is for version 2.5)
-
-### Install setuptools
-
-Setuptools is a package manager for Python. Installing setuptools will
-allow you to use `easy_install` on the next step.
-
-Get the installer from http://pypi.python.org/pypi/setuptools
-
-### Install Sphinx
-Run the following on a terminal (you may need to `sudo`):
-
-    easy_install Sphinx
-
-### Install Make
-Depending on your OS, instructions to install will vary.
-
-linux variants with apt-get: sudo apt-get install build-esentials
-
-OS X - download and install the developer tools
-
-windows: http://gnuwin32.sourceforge.net/packages/make.htm
-
-### Generate the docs
-Finally, to generate the docs. All you have to do is run this on a terminal:
-
-   mvn clean jetty:run
-
-
-That's it, you should find the site running at http://localhost:8080/
-
-If you want to work in eclipse, prepare the project to be imported with:
-
-  mvn eclipse:eclipse
-
-
-After making changes you can see them reflected in your local server by opening a new terminal and executing:
-
-  mvn clean compile
-
 
 ## Some rules
 
@@ -86,7 +43,7 @@ Most of this is simply lifted from the Python documentation.
 ## Tips
 
 ### Text highlighting
-You can apply certain style to text, just by putting some marks on it, here are some examples: **bold**, *italics*, \`\`monospaced text\`\`.
+You can apply certain style to text, just by putting some marks on it, here are some examples: \*\*bold\*\*, \*italics\*, \`\`monospaced text\`\`.
 
 ### Links
 To make links you have 4 alternatives:
@@ -96,5 +53,6 @@ To make links you have 4 alternatives:
  # Titles are link targets also! All you have to do is put the title followed with an underscore like in \`Some rules\`_ or \`Tips_\`
  # Links within the documentation but on other pages can be created by using the `:ref:` syntax. First, create a reference to the section you want by putting `.. _sectionName-reference:` just before the text. There are three important parts to this: The ".." at the beginning tells Sphinx not to display the output, the underscore denotes this is a reference (similar to method 3) and the colon (:) tells Sphinx that the following content is being referenced. Then, to create the link write `:ref:\`Section Title <sectionName-reference>\`` "Section Title" will be displayed in the output and linked to the section named.
    
-=== Further reading ===
+### Further reading
+
 Off course, the next point to go from here if you find any problems is: http://docutils.sourceforge.net/docs/user/rst/quickref.html or http://sphinx.pocoo.org/rest.html
