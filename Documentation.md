@@ -11,7 +11,6 @@ The official documentation for Selenium can be found at http://www.seleniumhq.or
 ## Documentation markup language
 We use reStructured Text for structuring and shaping the documentation, therefore it is required to know the basics of it by reading
 
- * http://jrst.labs.libre-entreprise.org/jrst/en/user/RSTpresentation.html (shorter, concise)
  * http://docutils.sourceforge.net/docs/user/rst/quickref.html (short, with lots of examples)
  * http://docutils.sourceforge.net/docs/ref/rst/restructuredtext.html (longer, more advanced)
 
